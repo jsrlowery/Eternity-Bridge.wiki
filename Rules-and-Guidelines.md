@@ -3,4 +3,4 @@ For organization and clean code, the IGDC team has decided that all contributors
 
 1. Make sure that you are up to speed before contributing and, when you do, leave a description for it.
 
-2. Programmers must place comments in their code. Private variables and functions should begin with an underscore. Variables use lowerCamelCase. Constants use ALLUPPERCASE. Everything else uses UpperCamelCase.
+2. Programmers must place comments in their code. Private variables and functions should begin with an underscore. Variables use lowerCamelCase. Constants use ALLUPPERCASE. Everything else uses UpperCamelCase. No line of code should be longer than 100 characters.
