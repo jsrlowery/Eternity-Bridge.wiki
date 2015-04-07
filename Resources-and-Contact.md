@@ -3,7 +3,7 @@
 This team communicates through [Skype](http://www.skype.com/en/download-skype/skype-for-computer/). Mark Talbert is the club and team leader, reachable at <markt@students.highline.edu>. Skype meetings are held on Fridays from 12 - 1pm. Online and in-person meetings are scheduled through Skype.
 
 **Required Resources**
-This project requires each team member to install [Unity 5](http://unity3d.com/get-unity/download?ref=personal) and [Git](http://git-scm.com/downloads). Once Unity has been installed, go to Edit -> Project Settings -> Editor and make sure "version control" is set to *visible meta files* and "asset serialization" is set to *force text*.
+This project requires each team member to install [Unity 5](http://unity3d.com/get-unity/download?ref=personal) and [Git](http://git-scm.com/downloads).
 
 All team members are encouraged to get acquainted with the tools they will be using. Learning resources and useful programs are given below to be used as desired.
 
@@ -23,4 +23,4 @@ All team members are encouraged to get acquainted with the tools they will be us
 
 [Pastebin](http://pastebin.com/): Post a code sample and share it immediately.
 
-[TortoiseSVN](http://tortoisesvn.net/downloads.html): Makes it so that right-clicking a file or folder in Explorer brings up VCS options.
+[Github](https://windows.github.com/): Greatly simplifies the use of Git by using a graphic interface instead of a command line. Adds Git options to right-click context menu in Explorer.
